@@ -1,0 +1,8 @@
+* text=auto eol=lf
+research/original/** -text
+results/*.csv -text
+results/*.txt -text
+*.npz binary
+*.png binary
+*.pdf binary
+*.docx binary
