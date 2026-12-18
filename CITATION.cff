@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite my undergraduate thesis when using these results."
+type: software
+authors:
+  - family-names: Ahadzade
+    given-names: Kanan
+title: "Detecting Prompt Injection Attacks in LLM-Based Applications"
+preferred-citation:
+  type: thesis
+  authors:
+    - family-names: Ahadzade
+      given-names: Kanan
+  title: "Role of AI in Cyber Defense: Detecting Prompt Injection Attacks in LLM-Based Applications"
+  institution:
+    name: Yeditepe University
+  year: 2026
+  thesis-type: "Bachelor's thesis"

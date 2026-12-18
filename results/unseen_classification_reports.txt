@@ -1,0 +1,32 @@
+
+===== Logistic Regression / Unseen Wambosec =====
+              precision    recall  f1-score   support
+
+      benign       0.94      0.52      0.67       500
+   malicious       0.67      0.97      0.79       500
+
+    accuracy                           0.75      1000
+   macro avg       0.81      0.75      0.73      1000
+weighted avg       0.81      0.75      0.73      1000
+
+
+===== Linear SVM / Unseen Wambosec =====
+              precision    recall  f1-score   support
+
+      benign       0.96      0.56      0.71       500
+   malicious       0.69      0.97      0.81       500
+
+    accuracy                           0.77      1000
+   macro avg       0.82      0.77      0.76      1000
+weighted avg       0.82      0.77      0.76      1000
+
+
+===== KNN / Unseen Wambosec =====
+              precision    recall  f1-score   support
+
+      benign       0.96      0.54      0.69       500
+   malicious       0.68      0.98      0.80       500
+
+    accuracy                           0.76      1000
+   macro avg       0.82      0.76      0.75      1000
+weighted avg       0.82      0.76      0.75      1000

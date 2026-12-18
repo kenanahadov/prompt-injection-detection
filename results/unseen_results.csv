@@ -1,0 +1,4 @@
+evaluation_set,model,accuracy,precision_malicious,recall_malicious,f1_malicious,suitability_score
+unseen_wambosec,Linear SVM,0.769,0.6907801418439716,0.974,0.808298755186722,0.8667195020746888
+unseen_wambosec,KNN,0.758,0.6796657381615598,0.976,0.8013136288998358,0.8625254515599343
+unseen_wambosec,Logistic Regression,0.746,0.6703601108033241,0.968,0.7921440261865794,0.8532576104746318
